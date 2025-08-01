@@ -1,0 +1,56 @@
+{
+  "uploadVideos": [
+    {
+      "id": "dbbe",
+      "caption": "avatar",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8"
+    },
+    {
+      "id": "dbbe",
+      "caption": "avatar",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8"
+    },
+    {
+      "id": "dbbe",
+      "caption": "avatar",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8"
+    }
+  ],
+  "categories": [
+    {
+      "id": "0236",
+      "categoryName": "bnm",
+      "allVideos": [
+        {
+          "id": "d574",
+          "caption": "css",
+          "imgUrl": "https://media.licdn.com/dms/image/v2/D4D0BAQG0bGi7bIhFpg/company-logo_200_200/company-logo_200_200/0/1730289270835/w3schools_academy_logo?e=2147483647&v=beta&t=4szA3r7P52L6vnWSsZI_SbOhT3e8ZYXM0w2-qBZOKuM",
+          "youtubeLink": "https://www.youtube.com/embed/gh5zg3G24tE"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "4bcc",
+      "caption": "avatar",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8",
+      "timeStamp": "29/7/2025, 9:56:30 pm India Standard Time"
+    },
+    {
+      "id": "a61e",
+      "caption": "avatar",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8",
+      "timeStamp": "29/7/2025, 9:56:59 pm India Standard Time"
+    },
+    {
+      "id": "b5bb",
+      "caption": "avatar",
+      "youtubeLink": "https://www.youtube.com/embed/nb_fFj_0rq8",
+      "timeStamp": "31/7/2025, 8:19:56 pm India Standard Time"
+    }
+  ]
+}
